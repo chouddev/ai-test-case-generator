@@ -16,7 +16,6 @@ OpenAI's API.
 - Python
 - OpenAI API
 - Streamlit (planned)
-- Pydantic (planned)
 
 ## Architecture
 Jira User Story
@@ -30,12 +29,7 @@ OpenAI Responses API
        v
 Generated Test Scenarios
 
-## Future Enhancements
-- Streamlit user interface
-- Structured JSON responses
-- Test case export to Excel
-- Requirement coverage analysis
-- Playwright test generation
-
 ## Status
-Work in progress.
+Completed
+Screenshots 
+
